@@ -1,8 +1,10 @@
 Due to the framework's nature as an wrapper for Malmo, a few steps must be taken in order to be able to boot up and run Marlo.
 
+[Go to Install Malmo](#install-malmo)
+
 Marlo **requires** **Python3** and **Java8** to be installed. On _Windows_ Python3 **MUST** be the 64bit version.
 
-## 1. Install a suitable version of Malmo
+## 1. Install Malmo
 
 Please see the following alternatives:
 
