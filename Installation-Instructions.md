@@ -4,7 +4,8 @@ Due to the framework's nature as an wrapper for Malmo, a few steps must be taken
 
 [Check if Malmo is installed properly](#2.-check-malmo-install)
 
-[CONTRIBUTE](.#4---contribute)
+
+
 
 
 Marlo **requires** **Python3** and **Java8** to be installed. On _Windows_ Python3 **MUST** be the 64bit version.
