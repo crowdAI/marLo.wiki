@@ -4,6 +4,9 @@ Due to the framework's nature as an wrapper for Malmo, a few steps must be taken
 
 [Check if Malmo is installed properly](#2.-check-malmo-install)
 
+[CONTRIBUTE](.#4---contribute)
+
+
 Marlo **requires** **Python3** and **Java8** to be installed. On _Windows_ Python3 **MUST** be the 64bit version.
 
 ##1. Install Malmo
@@ -56,6 +59,7 @@ On Linux and MacOS, You will need to include the MalmoPython.so library on your 
 
 Mincraft can then be launched from the malmo/Minecraft directory using the launchClient.sh or launchClient.bat script with the -port argument specifying the port.
 
+### 4 - CONTRIBUTE
 
 ##2. Check Malmo Install
 
