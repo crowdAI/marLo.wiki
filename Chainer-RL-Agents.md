@@ -4,6 +4,12 @@ Chainer "is a Python-based deep learning framework aiming at flexibility". It ha
 
 The framework presents a wide range of algorithms and deep learning tools which facilitate a quick start-up and as such is ideal for drafts. ChainerRL communicates seamlessly with OpenAI's Gym framework, thus relieving a lot of structural stress off of you - the competitor - and allowing you to focus strictly on your agent's behaviour.
 
+This page contains pointers to:
+ - [Setup ChainerRL](https://github.com/crowdAI/marLo/wiki/Chainer-RL-Agents#chainerrl-setup)
+ - [A step-by-step PPO Agent tutorial](https://github.com/crowdAI/marLo/wiki/Chainer-RL-Agents#a-ppo-agent)
+
+
+## ChainerRL Setup
 
 ### Installing and running ChainerRL
 Please refer to ChainerRL's [official GitHub](https://github.com/chainer/chainerrl) for installation instructions and further documentation. Alternatively, you can simply use PyPi to download and install ChainerRL as a package via the following command: *pip install chainerrl*. Following this, you can simply proceed to testing it out via following the steps laid out in ChainerRL's official [getting started guide](https://github.com/chainer/chainerrl/blob/master/examples/quickstart/quickstart.ipynb).
@@ -28,7 +34,12 @@ In case you've installed Malmo as a PyPi wheel, you can use the following comman
 python3 -c 'import malmo.minecraftbootstrap; malmo.minecraftbootstrap.launch_minecraft()'
 ```
 
-You are now ready to start putting together your ChainerRL PPO!
+You are now ready to start using ChainerRL!
+
+
+## A PPO Agent
+
+This section describes how to create, step by step, a ChainerRL PPO agent.
 
 #### Imports and variables
 Let us first import PPO, its subsidiary A3C, as well as other chainer and chainerRL-related classes. We will also import numpy and marlo as these will be used later.
