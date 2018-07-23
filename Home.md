@@ -1,4 +1,4 @@
-Welcome to the MarLo wiki! 
+Welcome to the MARLO wiki! 
 
 MARLO (short for Multi-Agent Reinforcement Learning in MalmO) is an Artificial Intelligence competition primarily aimed towards the goal of implementing reinforcement learning agents with a great degree of generality, capable of solving problems in pseudo-random, procedurally changing multi-agent environments within the world of the mediatic phenomenon game Minecraft.
 
