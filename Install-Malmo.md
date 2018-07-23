@@ -48,4 +48,4 @@ Mincraft can then be launched from the malmo/Minecraft directory using the launc
 
 ***
 
-Once Malmo is installed, you can either [check the Installation](https://github.com/crowdAI/marLo/wiki/Check-Malmo-Installation) or proceed to [install MARLO](https://github.com/crowdAI/marLo/wiki/Install-MARLO).
+Once Malmo is installed, you can either [check Malmo installation](https://github.com/crowdAI/marLo/wiki/Check-Malmo-Installation) or proceed to [install MARLO](https://github.com/crowdAI/marLo/wiki/Install-MARLO).
