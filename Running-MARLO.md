@@ -36,6 +36,8 @@ while not done:
 env.close()
 ```
 
+More documentation about configuration options is in [docs/init.md](docs/init.md).
+
 ### Running the Multi-agent examples
 
 The multi-agent examples can be run from the marlo directory.
