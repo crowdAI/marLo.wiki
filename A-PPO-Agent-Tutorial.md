@@ -47,7 +47,7 @@ class A3CFFSoftmax(chainer.ChainList, a3c.A3CModel):
 ```
 
 #### Creating the environment
-First, let us create a phi function that transforms items to float32 (since ChaineRL uses float32, but Gym uses float64!)
+First, let us create a phi function that transforms items to float32 (since ChainerRL uses float32, but Gym uses float64!)
 ```python3
 def phi(obs):
     return obs.astype(np.float32)
