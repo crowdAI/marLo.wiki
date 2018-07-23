@@ -1,0 +1,49 @@
+## Install Malmo
+
+Please see the following alternatives:
+
+### A) Pip install
+
+```bash
+pip3 install malmo
+```
+
+### B) Malmo repack
+
+This can easily be done by following the step-by-step guide that Malmo provides for [Windows](https://github.com/Microsoft/malmo/blob/master/doc/install_windows.md), [Linux](https://github.com/Microsoft/malmo/blob/master/doc/install_linux.md), [MacOSX](https://github.com/Microsoft/malmo/blob/master/doc/install_macosx.md).
+
+Please make sure to download a pre-compiled version of Malmo as posted on the release page as doing this is ***not*** the same as downloading the GitHub repository ZIP file. If you choose to download the repository, you will have to ***build the package yourself*** which is a lengthier process. If you get errors along the lines of "ImportError: No module named MalmoPython" it will probably be because you have made this mistake.*
+
+Please ensure that all the redistributables that Malmo requires are installed correctly, and that the following entries appear as environment variables:
+
+        * MALMO_XSD_PATH = Malmo_dir\Schemas folder
+        * JAVA_HOME = jdk installation folder
+
+### C) Via Anaconda
+Assuming you have [Anaconda](https://www.anaconda.com/download) installed :
+
+### C.1) Env Setup
+```bash
+conda create python=3.6 --name malmo
+# you are free to replace '3.6' with python '3.5' or python '2.7'.
+# Though only python 3.* versions will be officially supported.
+source activate malmo
+conda config --add channels conda-forge
+```
+
+### C.2) Install malmo
+```python
+conda install -c crowdai malmo
+conda install gcc psutil
+pip install pygame
+```
+
+## D) Alternatively install malmo from GitHub
+
+If the above fails then you may need to install malmo manually:
+
+Please see [Malmo GitHub](https://github.com/Microsoft/malmo) on how to install Malmo from a binary release or building from source.
+
+On Linux and MacOS, You will need to include the MalmoPython.so library on your PYTHONPATH.
+
+Mincraft can then be launched from the malmo/Minecraft directory using the launchClient.sh or launchClient.bat script with the -port argument specifying the port.
