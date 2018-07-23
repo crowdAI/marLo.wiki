@@ -1,5 +1,5 @@
 
-This section describes how to create, step by step, a ChainerRL PPO agent.
+This section describes how to create, step by step, a ChainerRL PPO agent. Note that you need to have ChainerRL set up before being able to create agents (check [here](https://github.com/crowdAI/marLo/wiki/ChainerRL-Setup))
 
 #### 1. Imports and variables
 Let us first import PPO, its subsidiary A3C, as well as other chainer and chainerRL-related classes. We will also import numpy and marlo as these will be used later.
