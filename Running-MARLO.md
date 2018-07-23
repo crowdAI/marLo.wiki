@@ -36,7 +36,7 @@ while not done:
 env.close()
 ```
 
-More documentation about configuration options is in [docs/init.md](docs/init.md).
+More documentation about configuration options is in [docs/init.md](https://github.com/crowdAI/marLo/blob/master/docs/init.md).
 
 ### Running the Multi-agent examples
 
