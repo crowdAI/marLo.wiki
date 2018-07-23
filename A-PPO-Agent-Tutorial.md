@@ -1,7 +1,7 @@
 
 This section describes how to create, step by step, a ChainerRL PPO agent.
 
-#### Imports and variables
+#### 1. Imports and variables
 Let us first import PPO, its subsidiary A3C, as well as other chainer and chainerRL-related classes. We will also import numpy and marlo as these will be used later.
 
 ```python3
@@ -31,7 +31,7 @@ lr = 3e-4
 bound_mean = False
 normalize_obs = False
 ```
-#### Declaring a policy
+#### 2. Declaring a policy
 We will use the A3C feedforward softmax policy, and this will be implemented in a standard fashion as below:
 ```python3
 class A3CFFSoftmax(chainer.ChainList, a3c.A3CModel):
@@ -46,7 +46,7 @@ class A3CFFSoftmax(chainer.ChainList, a3c.A3CModel):
         return self.pi(state), self.v(state)
 ```
 
-#### Creating the environment
+#### 3. Creating the environment
 First, let us create a phi function that transforms items to float32 (since ChainerRL uses float32, but Gym uses float64!)
 ```python3
 def phi(obs):
@@ -85,7 +85,7 @@ print('actions:', str(env.action_space))
 ```
 The print comments are there solely for debugging reasons, they tend to be rather helpful when something goes wrong whilst trying to kick an environment off.
 
-#### Initialize the agent
+#### 4. Initialize the agent
 In order to create a PPO agent, we must initialize it. ChainerRL's PPO agent class requires a model parameter, which is represented here by our chosen softmax policy. Therefore, we need to instantiate our policy for use in the agent:
 ```python3
 timestep_limit = env.spec.tags.get(
@@ -116,7 +116,7 @@ agent = PPO(
         )
  ```
 
- #### Decay the learning and cliping rate linearly
+ #### 5. Decay the learning and cliping rate linearly
  This step is simply used as part of the implementation of PPO, which supposes a linear decay for the learning rate towards zero:
  ```python3
  # Linearly decay the learning rate to zero
@@ -135,7 +135,7 @@ def clip_eps_setter(env, agent, value):
 clip_eps_decay_hook = experiments.LinearInterpolationHook(
 	steps, 0.2, 0, clip_eps_setter)
  ```
- #### Start training!
+ #### 6. Start training!
  We should loop over the number of episodes and timesteps as initialized at the beginning of this file whilst calling the *act()* method of the PPO as we go, which can be rather cumbersome. Fortunately, ChainerRL provides an easy way to do this via its [experiments pack](https://github.com/chainer/chainerrl/tree/master/chainerrl/experiments). Let us call the *train_agent_with_evaluation()* function on our PPO:
  ```python3
  # Start training/evaluation
