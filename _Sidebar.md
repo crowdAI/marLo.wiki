@@ -4,6 +4,6 @@
    - [Instal Malmo](https://github.com/crowdAI/marLo/wiki/Install-Malmo)
    - [Check Malmo Installation](https://github.com/crowdAI/marLo/wiki/Check-Malmo-Installation)
    - [Install MARLO](https://github.com/crowdAI/marLo/wiki/Install-MARLO)
- - [Running MARLO Agents](https://github.com/crowdAI/marLo/wiki/Running-MARLO)
+ - [Creating MARLO Agents](https://github.com/crowdAI/marLo/wiki/Creating-MARLO-Agents)
    - [Chainer RL Agents](https://github.com/crowdAI/marLo/wiki/Chainer-RL-Agents)
  - [Submit](https://github.com/crowdAI/marLo/wiki/Submit)
