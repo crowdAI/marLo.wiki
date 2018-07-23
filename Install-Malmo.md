@@ -1,5 +1,3 @@
-## Install Malmo
-
 Please see the following alternatives:
 
 ### A) Pip install
@@ -47,3 +45,7 @@ Please see [Malmo GitHub](https://github.com/Microsoft/malmo) on how to install 
 On Linux and MacOS, You will need to include the MalmoPython.so library on your PYTHONPATH.
 
 Mincraft can then be launched from the malmo/Minecraft directory using the launchClient.sh or launchClient.bat script with the -port argument specifying the port.
+
+***
+
+Once Malmo is installed, you can either [check the Installation](https://github.com/crowdAI/marLo/wiki/Check-Malmo-Installation) or proceed to [install MARLO](https://github.com/crowdAI/marLo/wiki/Install-MARLO).
