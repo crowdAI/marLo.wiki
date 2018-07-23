@@ -6,4 +6,7 @@
    - [Install MARLO](https://github.com/crowdAI/marLo/wiki/Install-MARLO)
  - [Creating MARLO Agents](https://github.com/crowdAI/marLo/wiki/Creating-MARLO-Agents)
    - [Chainer RL Agents](https://github.com/crowdAI/marLo/wiki/Chainer-RL-Agents)
+     - [ChainerRL Setup](https://github.com/crowdAI/marLo/wiki/ChainerRL-Setup)
+     - [PPO Agent Tutorial](https://github.com/crowdAI/marLo/wiki/A-PPO-Agent-Tutorial)
+     - [Plotting with TensorBoard](https://github.com/crowdAI/marLo/wiki/Plotting-with-TensorBoard)
  - [Submit](https://github.com/crowdAI/marLo/wiki/Submit)
