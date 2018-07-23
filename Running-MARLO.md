@@ -1,11 +1,37 @@
-*Note*: Ensure that you have the env directory `MALMO_XSD_PATH` pointing to the correct Schemas folder.
+Some initial checks:
+
+ - Ensure that you have the env directory `MALMO_XSD_PATH` pointing to the correct Schemas folder.
 If you are using the conda package for malmo, then you can do a :
 `export MALMO_XSD_PATH=$CONDA_PREFIX/install/Schemas`.   
 
+ - Also do ensure that you have a Minecraft client running on port `10000`.
 
+### Random Sample Single-Agent
 
+The following simple script should run a random agent in a single-player environment: 
 
-## Running the multi agent examples
+```python
+import gym
+import marlo
+
+env = gym.make('MinecraftBasic-v0')
+env.init(
+    allowContinuousMovement=["move", "turn"],
+    videoResolution=[800, 600]
+    )
+env.reset()
+
+done = False
+while not done:
+        env.render()
+        action = env.action_space.sample()
+        obs, reward, done, info = env.step(action)
+        print(action)
+
+env.close()
+```
+
+### Running the Multi-agent examples
 
 The multi-agent examples can be run from the marlo directory.
 
@@ -21,4 +47,3 @@ Once two minecraft windows appear, run the multi agent example with:
 ```
 python3 -m examples.multiagentexample --turn_based --rollouts 10  --mission_file mob_chase.xml
 ```
-or for the full Chainer RL experience:
