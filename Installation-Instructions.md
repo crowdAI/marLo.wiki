@@ -1,8 +1,18 @@
 Due to the framework's nature as an wrapper for Malmo, a few steps must be taken in order to be able to boot up and run Marlo.
 
+Marlo requires Python3 and Java8 to be installed. On Windows Python3 MUST be the 64bit version.
+
 ## 1. Install a suitable version of Malmo
 
-### A) Malmo repack
+Please see the following alternatives:
+
+### A) Pip install
+
+```bash
+pip3 install malmo
+```
+
+### B) Malmo repack
 
 This can easily be done by following the step-by-step guide that Malmo provides for [Windows](https://github.com/Microsoft/malmo/blob/master/doc/install_windows.md), [Linux](https://github.com/Microsoft/malmo/blob/master/doc/install_linux.md), [MacOSX](https://github.com/Microsoft/malmo/blob/master/doc/install_macosx.md).
 
@@ -13,10 +23,10 @@ Please ensure that all the redistributables that Malmo requires are installed co
         * MALMO_XSD_PATH = Malmo_dir\Schemas folder
         * JAVA_HOME = jdk installation folder
 
-### B) Via Anaconda
+### C) Via Anaconda
 Assuming you have [Anaconda](https://www.anaconda.com/download) installed :
 
-### B.1) Env Setup
+### C.1) Env Setup
 ```bash
 conda create python=3.6 --name malmo
 # you are free to replace '3.6' with python '3.5' or python '2.7'.
@@ -25,12 +35,23 @@ source activate malmo
 conda config --add channels conda-forge
 ```
 
-### B.2) Install malmo
+### C.2) Install malmo
 ```python
 conda install -c crowdai malmo
 conda install gcc psutil
 pip install pygame
 ```
+
+## D) Alternatively install malmo from GitHub
+
+If the above fails then you may need to install malmo manually:
+
+Please see [Malmo GitHub](https://github.com/Microsoft/malmo) on how to install Malmo from a binary release or building from source.
+
+On Linux and MacOS, You will need to include the MalmoPython.so library on your PYTHONPATH.
+
+Mincraft can then be launched from the malmo/Minecraft directory using the launchClient.sh or launchClient.bat script with the -port argument specifying the port.
+
 
 ## 2. Check if Malmo is installed properly
 
