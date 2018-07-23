@@ -1,4 +1,8 @@
-Welcome to the MarLo wiki! Please follow the links below to find the instructions for installing, running and submitting agents to the MarlO Competition:
+Welcome to the MarLo wiki! 
+
+MARLO (short for Multi-Agent Reinforcement Learning in MalmO) is an Artificial Intelligence competition primarily aimed towards the goal of implementing reinforcement learning agents with a great degree of generality, capable of solving problems in pseudo-random, procedurally changing multi-agent environments within the world of the mediatic phenomenon game Minecraft.
+
+Please follow the links below to find the instructions for installing, running and submitting agents to the MARLO Competition:
 
  - Install
  - Execute
