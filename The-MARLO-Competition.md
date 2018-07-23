@@ -8,7 +8,7 @@ The framework is written as an extension to [OpenAI's Gym](https://github.com/op
 
 Please follow the links below to find the instructions for installing, running and submitting agents to the MARLO Competition:
 
- - Install
+ - [Installation Instructions](https://github.com/crowdAI/marLo/wiki/Installation-Instructions)
  - Execute
  - Submit
 
