@@ -4,7 +4,6 @@ Marlo **requires** **Python3** and **Java8** to be installed. On _Windows_ Pytho
 
 The steps to follow are:
  1. [Install Malmo](https://github.com/crowdAI/marLo/wiki/Install-Malmo)
- 2. [Check Malmo Installation](https://github.com/crowdAI/marLo/wiki/Check-Malmo-Installation) (Optional) 
- 3. [Install MARLO](https://github.com/crowdAI/marLo/wiki/Install-MARLO)
+ 2. [Install MARLO](https://github.com/crowdAI/marLo/wiki/Install-MARLO)
 
 Once MARLO is installed, you can proceed to [Create MARLO Agents](https://github.com/crowdAI/marLo/wiki/Creating-MARLO-Agents).
