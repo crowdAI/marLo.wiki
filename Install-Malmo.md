@@ -1,6 +1,6 @@
 Please see the following alternatives:
 
-### A) Pip install
+### A) Pip install (Python version <= 3.6)
 
 ```bash
 pip3 install malmo
