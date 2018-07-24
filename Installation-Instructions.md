@@ -7,4 +7,4 @@ The steps to follow are:
  2. [Check Malmo Installation](https://github.com/crowdAI/marLo/wiki/Check-Malmo-Installation) (Optional) 
  3. [Install MARLO](https://github.com/crowdAI/marLo/wiki/Install-MARLO)
 
-Once MARLO is installed, you can proceed to [Run MARLO](https://github.com/crowdAI/marLo/wiki/Running-MARLO).
+Once MARLO is installed, you can proceed to [Create MARLO Agents](https://github.com/crowdAI/marLo/wiki/Creating-MARLO-Agents).
