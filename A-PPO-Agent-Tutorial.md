@@ -195,7 +195,7 @@ experiments.train_agent_with_evaluation(
 )
 ```
 
-If you would like to draw out the computational graph of the agent, you may use ChainerRL's draw_computational_graph function. Their official example for this is:
+If you would like to draw out the computational graph of the agent, you may use ChainerRL's [draw_computational_graph](https://github.com/chainer/chainerrl/blob/master/chainerrl/misc/draw_computational_graph.py) function. Their official example for this is:
 ```python3
 # Draw the computational graph and save it in the output directory.
 chainerrl.misc.draw_computational_graph(
