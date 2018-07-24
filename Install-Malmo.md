@@ -6,6 +6,22 @@ Please see the following alternatives:
 pip3 install malmo
 ```
 
+Create or change into a working directory where you would like Malmo to be installed (in a sub directory named MalmoPlatform) and do:
+
+```bash
+python3 -c "import malmo.minecraftbootstrap; malmo.minecraftbootstrap.download(branch='malmorel')"
+```
+
+Please make sure you have git installed. This command will create a new directory (called MalmoPlatform) containing the Malmo GitHub project in your (current) working directory. By default, the master branch is downloaded. You can specify a branch using a string keyword argument (named branch) to the download function - which can be necessary if the malmo package was not installed recently and the download is for some reason done again.
+
+Please remember to set up the MALMO_XSD_PATH environment variable to point to the MalmoPlatform/Schemas directory. i.e. full path of working dir and MalmoPlatform/Schema.
+
+You can now launch Minecraft from your working directory:
+
+```bash
+python3 -c "import malmo.minecraftbootstrap; malmo.minecraftbootstrap.launch_minecraft()"
+```
+
 ### B) Malmo repack
 
 This can easily be done by following the step-by-step guide that Malmo provides for [Windows](https://github.com/Microsoft/malmo/blob/master/doc/install_windows.md), [Linux](https://github.com/Microsoft/malmo/blob/master/doc/install_linux.md), [MacOSX](https://github.com/Microsoft/malmo/blob/master/doc/install_macosx.md).
