@@ -1,4 +1,4 @@
-Please see the following alternatives:
+Please see the following 4 **alternatives**:
 
 ### A) Pip install (Python version <= 3.6)
 
@@ -85,4 +85,6 @@ Mincraft can then be launched from the malmo/Minecraft directory using the launc
 ***
 
 Once Malmo is installed, you can now proceed to [install MARLO](https://github.com/crowdAI/marLo/wiki/Install-MARLO).
+
+
 
