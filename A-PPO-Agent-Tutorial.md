@@ -70,7 +70,7 @@ turn_based = args.turn_based
 number_of_rollouts = args.rollouts	
 ```
 
-You can now declare any environment name that you like, as long as it does not clash with any of our pre-registered environments which you can find [here](https://github.com/crowdAI/marLo/blob/master/docs/available_envs.md). This is not mandatory, but can be done if you like:
+You can now declare any environment name that you like, as long as it does not clash with any of our pre-registered environments which you can find [here](https://github.com/crowdAI/marLo/blob/master/docs/available_envs.md). This is not mandatory, but is definitely a valid option:
 ```python3
 # Ensure that you have a minecraft-client running with : marlo-server --port 10000
 env_name = 'debug-v0'
@@ -193,6 +193,15 @@ experiments.train_agent_with_evaluation(
 		clip_eps_decay_hook,
 	],
 )
+```
+
+If you would like to draw out the computational graph of the agent, you may use ChainerRL's draw_computational_graph function. Their official example for this is:
+```python3
+# Draw the computational graph and save it in the output directory.
+chainerrl.misc.draw_computational_graph(
+	[q_func(np.zeros_like(obs_space.low, dtype=np.float32)[None])],
+	os.path.join(outdir, 'model')
+	)
 ```
 
 Et voila! Your agent is now ready to start aggressively walking towards walls for weeks on end as it finds its way through the complex jungle that Minecraft gameplay is!
