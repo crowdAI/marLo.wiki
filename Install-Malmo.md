@@ -1,6 +1,6 @@
 Please see the following 4 **alternatives**:
 
-### A) Pip install (Python version <= 3.6)
+### A) Pip install
 
 ```bash
 pip3 install malmo
@@ -14,7 +14,7 @@ python3 -c "import malmo.minecraftbootstrap; malmo.minecraftbootstrap.download(b
 
 Please make sure you have **git** installed. This command will create a new directory (called MalmoPlatform) containing the Malmo GitHub project in your (current) working directory. By default, the master branch is downloaded. You can specify a branch using a string keyword argument (named branch) to the download function - which can be necessary if the malmo package was not installed recently and the download is for some reason done again.
 
-Please remember to set up the MALMO_XSD_PATH environment variable to point to the MalmoPlatform/Schemas directory. i.e. full path of working dir and MalmoPlatform/Schema.
+Please remember to set up the MALMO_XSD_PATH environment variable to point to the MalmoPlatform/Schemas directory. i.e. full path of working dir and MalmoPlatform/Schemas.
 
 You can now launch Minecraft from your working directory:
 
