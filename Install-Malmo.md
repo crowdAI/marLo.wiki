@@ -22,6 +22,14 @@ You can now launch Minecraft from your working directory:
 python3 -c "import malmo.minecraftbootstrap; malmo.minecraftbootstrap.launch_minecraft()"
 ```
 
+This may take some time (minutes if it's the first run as it needs to build Minecraft Forge).
+
+The malmo package includes a simple test mission which you can run as follows:
+
+```bash
+python3 -c 'from malmo.run_mission import run; run()'
+```
+
 ### B) Malmo repack
 
 This can easily be done by following the step-by-step guide that Malmo provides for [Windows](https://github.com/Microsoft/malmo/blob/master/doc/install_windows.md), [Linux](https://github.com/Microsoft/malmo/blob/master/doc/install_linux.md), [MacOSX](https://github.com/Microsoft/malmo/blob/master/doc/install_macosx.md).
