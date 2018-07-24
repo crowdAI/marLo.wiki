@@ -7,21 +7,26 @@ Let us first import PPO, its subsidiary A3C, as well as other chainer and chaine
 ```python3
 from chainerrl.agents import a3c
 from chainerrl.agents import PPO
-from chainerrl import experiments
 from chainerrl import links
 from chainerrl import misc
 from chainerrl.optimizers.nonbias_weight_decay import NonbiasWeightDecay
 from chainerrl import policies
 import chainer
+
 import logging
 import sys
+import argparse
+
 import gym
+from gym.envs.registration import register
+
 import numpy as np
 import marlo
+from marlo import experiments
 import time
 
 # Tweakable parameters, can be turned into args if needed
-gpu = 1
+gpu = 0
 steps = 10 ** 6
 eval_n_runs = 10
 eval_interval = 10000
@@ -52,8 +57,33 @@ First, let us create a phi function that transforms items to float32 (since Chai
 def phi(obs):
     return obs.astype(np.float32)
 ```
+For testing purposes and not only, we've used command line arguments as parameters for our agents, and that stuck around. It's good practice (and could be extended to the parameters above), so let's do that as well:
+```python3
+parser = argparse.ArgumentParser(description='Multi-agent chainerrl DQN example')
+# Example missions: 'pig_chase.xml' or 'bb_mission_1.xml' or 'th_mission_1.xml'
+parser.add_argument('--rollouts', type=int, default=1, help='number of rollouts')
+parser.add_argument('--mission_file', type=str, default="basic.xml", help='the mission xml')
+parser.add_argument('--turn_based', action='store_true')
+args = parser.parse_args()
 
-With that out of the way, let us create the environment in a typical Gym fashion.
+turn_based = args.turn_based
+number_of_rollouts = args.rollouts	
+```
+
+You can now declare any environment name that you like, as long as it does not clash with any of our pre-registered environments which you can find [here](https://github.com/crowdAI/marLo/blob/master/docs/available_envs.md). This is not mandatory, but can be done if you like:
+```python3
+# Ensure that you have a minecraft-client running with : marlo-server --port 10000
+env_name = 'debug-v0'
+
+register(
+    id=env_name,
+    entry_point='marlo.envs:MinecraftEnv',
+    # Make sure mission xml is in the marlo/assets directory.
+    kwargs={'mission_file': args.mission_file}
+)
+```
+
+With that out of the way, let us create the environment in a typical Gym fashion:
 ```python3
 # Ensure that you have a minecraft-client running with : marlo-server --port 10000
 env = gym.make('MinecraftCliffWalking1-v0')
@@ -62,6 +92,16 @@ env.init(
     allowContinuousMovement=["move", "turn"],
     videoResolution=[800, 600]
     )
+```
+
+or, in the case that you've declared and registered your own environment name:
+```python3
+env = gym.make(env_name)
+
+resolution = [84, 84]  # [800, 600]
+config = {'allowDiscreteMovement': ["move", "turn"], 'videoResolution': resolution, "turn_based": turn_based}
+
+env.init(**config)
 ```
 
 Marlo environments support a wide range of initialization parameters, as seen [here](https://github.com/spMohanty/marLo/blob/dev/docs/init.md). You can use any of these in the *env_init()* function.
