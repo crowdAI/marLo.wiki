@@ -27,7 +27,7 @@ This may take some time (minutes if it's the first run as it needs to build Mine
 The malmo package includes a simple test mission which you can run as follows:
 
 ```bash
-python3 -c 'from malmo.run_mission import run; run()'
+python3 -c "from malmo.run_mission import run; run()"
 ```
 
 ### B) Malmo repack
