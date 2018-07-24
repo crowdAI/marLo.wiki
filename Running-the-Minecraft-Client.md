@@ -10,7 +10,8 @@ and on Windows use:
 %MALMO_MINECRAFT_ROOT%\launchClient.bat -port 10000
 ```
 
-(the port is optional. In fact, the default is 10000)
+(the port is optional. In fact, the default is 10000).
+
 
 Furthermore, if Malmo was installed via [pip](https://github.com/crowdAI/marLo/wiki/Install-Malmo#a-pip-install), you can also do: 
 
