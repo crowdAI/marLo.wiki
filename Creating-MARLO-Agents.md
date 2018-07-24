@@ -4,7 +4,8 @@ Some initial checks:
 If you are using the conda package for malmo, then you can do a :
 `export MALMO_XSD_PATH=$CONDA_PREFIX/install/Schemas`.   
 
- - Also do ensure that you have a Minecraft client running on port `10000`.
+ - Also do ensure that you have a [Minecraft client running](https://github.com/crowdAI/marLo/wiki/Running-the-Minecraft-Client) on port `10000`
+
 
 You are in the correct place if you want to [run a simple random agent](https://github.com/crowdAI/marLo/wiki/Creating-MARLO-Agents#random-sample-single-agent) or a [multi-agent example](https://github.com/crowdAI/marLo/wiki/Creating-MARLO-Agents#running-the-multi-agent-examples). 
 
