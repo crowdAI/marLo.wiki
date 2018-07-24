@@ -3,6 +3,7 @@
  - [Installation Instructions](https://github.com/crowdAI/marLo/wiki/Installation-Instructions)
    - [Install Malmo](https://github.com/crowdAI/marLo/wiki/Install-Malmo)
    - [Install MARLO](https://github.com/crowdAI/marLo/wiki/Install-MARLO)
+ - [Running the Minecraft Client](https://github.com/crowdAI/marLo/wiki/Running-the-Minecraft-Client)
  - [Creating MARLO Agents](https://github.com/crowdAI/marLo/wiki/Creating-MARLO-Agents)
    - [Chainer RL Agents](https://github.com/crowdAI/marLo/wiki/Chainer-RL-Agents)
      - [ChainerRL Setup](https://github.com/crowdAI/marLo/wiki/ChainerRL-Setup)
