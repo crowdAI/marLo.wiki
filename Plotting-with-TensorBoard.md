@@ -90,7 +90,10 @@ Why, exactly as stated above!
 
 Our basic experiments come shipped with a very simple implementation of Tensorboard-Chainer. At the time of the writing of this article, the train_agent experiment provides a scalar graph comprised of the final rewards per each episode as well as a graph comprised of the cumulated rewards of each episode. This is very simple to implement in your own custom experiments, and looks a little something like this: `writer.add_scalar('last reward in episode', r, t)` and `writer.add_scalar('reward', episode_r, t)`.
 
-Yes, really - it's *that* straightforward; you can also:
+Yes, really - it's *that* straightforward
+
+### How can YOU use Tensorboard?
+On top of the exemplified scalars above, you can also:
 - Add an image: `writer.add_image('Image', x, t)`
 - Add text: `writer.add_text('Text', 'text logged at step:'+str(t), t)`
 - Add audio: `writer.add_audio('Audio', x, t)`
