@@ -7,6 +7,6 @@ The framework presents a wide range of algorithms and deep learning tools which 
 This section contains pointers to:
  - [Setup ChainerRL](https://github.com/crowdAI/marLo/wiki/ChainerRL-Setup)
  - A step-by-step [PPO Agent tutorial](https://github.com/crowdAI/marLo/wiki/A-PPO-Agent-Tutorial)
- - [Plotting examples](https://github.com/crowdAI/marLo/wiki/Plotting-with-TensorBoard) using TensorBoard
+ - [Plotting examples](https://github.com/crowdAI/marLo/wiki/Experiments-and-plotting-with-TensorBoard) using TensorBoard
 
 
