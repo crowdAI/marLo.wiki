@@ -72,4 +72,28 @@ This script is truncated for space preservation reasons; its full length can be 
 # Tensorboard
 For the purpose of Marlo, we decided to use [Tensorboard](https://www.tensorflow.org/guide/summaries_and_tensorboard) for plotting and displaying data related to the agent's training. However, Tensorboard is a tool designed for use with [Tensorflow](https://www.tensorflow.org/), meaning it would not be very straightforward to use in a ChainerRL environment such as ours. Turns out, it is in fact rather straightforward!
 
-For the purposes of this, we are using neka-nat's Tensorboard-Chainer, which is an 
+For the purposes of this, we are using [neka-nat's](https://github.com/neka-nat) [Tensorboard-Chainer](https://github.com/neka-nat/tensorboard-chainer), which is an extension of [TensorboardX](https://github.com/lanpa/tensorboardX), which is in turn a multi-framework extension of Tensorboard.
+
+Using Tensorboard-Chainer is simple; you first have to import the required classes from the library, then initialize your logger:
+```python3
+from tb_chainer import utils, SummaryWriter
+
+timestr = time.strftime("%Y%m%d-%H%M%S")
+agentClassName = agent.__class__.__name__[:10]
+writer = SummaryWriter(r"tensorboard/tensorBoard_exp_"+timestr+"_"+agentClassName)
+```
+
+In this case, we've used a SummaryWriter with a directory name as the parameter. This bit of code is excerpt from the above experiments, which leads us to our next point.
+
+### How do WE use Tensorboard for you?
+Why, exactly as stated above!
+
+Our basic experiments come shipped with a very simple implementation of Tensorboard-Chainer. At the time of the writing of this article, the train_agent experiment provides a scalar graph comprised of the final rewards per each episode as well as a graph comprised of the cumulated rewards of each episode. This is very simple to implement in your own custom experiments, and looks a little something like this: `writer.add_scalar('last reward in episode', r, t)` and `writer.add_scalar('reward', episode_r, t)`.
+
+Yes, really - it's *that* straightforward; you can also:
+- Add an image: `writer.add_image('Image', x, t)`
+- Add text: `writer.add_text('Text', 'text logged at step:'+str(t), t)`
+- Add audio: `writer.add_audio('Audio', x, t)`
+- Add a histogram: `writer.add_histogram(name, chainer.cuda.to_cpu(param.data), t)`
+
+But the main use of this library we thought you'd be interested in is drawing graphs with named entities. For the sake of brevity, we will not paste the code for that here, however neka-nat provides a good [example](https://github.com/neka-nat/tensorboard-chainer/blob/master/examples/demo_graph.py) of named layers under a named scope in their project repository.
