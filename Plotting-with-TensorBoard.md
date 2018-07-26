@@ -99,4 +99,4 @@ On top of the exemplified scalars above, you can also:
 - Add audio: `writer.add_audio('Audio', x, t)`
 - Add a histogram: `writer.add_histogram(name, chainer.cuda.to_cpu(param.data), t)`
 
-But the main use of this library we thought you'd be interested in is drawing graphs with named entities. For the sake of brevity, we will not paste the code for that here, however neka-nat provides a good [example](https://github.com/neka-nat/tensorboard-chainer/blob/master/examples/demo_graph.py) of named layers under a named scope in their project repository.
+But the main use of this library we thought you'd be interested in is drawing graphs with named entities. For the sake of brevity, we will not paste the code for that here, however neka-nat provides a good [example](https://github.com/neka-nat/tensorboard-chainer/blob/master/examples/demo_graph.py) of named layers under a named scope in their project repository, which we recommend to follow should you be interested in pursuing this further.
