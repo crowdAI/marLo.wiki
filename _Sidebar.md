@@ -10,3 +10,4 @@
      - [PPO Agent Tutorial](https://github.com/crowdAI/marLo/wiki/A-PPO-Agent-Tutorial)
      - [Experiments and plotting with TensorBoard](https://github.com/crowdAI/marLo/wiki/Experiments-and-plotting-with-TensorBoard)
  - [Submit](https://github.com/crowdAI/marLo/wiki/Submit)
+ - [Troubleshooting](https://github.com/crowdAI/marLo/wiki/Troubleshooting)
