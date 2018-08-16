@@ -1,3 +1,5 @@
+# Deprecated : Please follow the instructions at the official instructions at : http://marlo.readthedocs.io/ 
+
 Some initial checks:
 
  - Ensure that you have the env directory `MALMO_XSD_PATH` pointing to the correct Schemas folder.
