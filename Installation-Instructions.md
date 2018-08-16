@@ -1,5 +1,7 @@
 Due to the framework's nature as an wrapper for Malmo, a few steps must be taken in order to be able to boot up and run Marlo.
 
+# Deprecated : Please follow the instructions at the official instructions at : http://marlo.readthedocs.io/ 
+
 Marlo **requires** **Python3** and **Java8** to be installed. On _Windows_ Python3 **MUST** be the 64bit version.
 
 The steps to follow are:
